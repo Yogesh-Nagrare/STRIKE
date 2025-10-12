@@ -55,8 +55,7 @@ project/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/yourprojectname.git
-
+   git clone https://github.com/Yogesh-Nagrare/STRIKE.git
 🧠 Learning Highlights
 
 This project helps you understand and apply:
