@@ -1,5 +1,5 @@
 ## 🔗 Live Demo  
-[STRIKE](https://strikeyn.netlify.app/)
+[https://strikeyn.netlify.app/](https://strikeyn.netlify.app/)
 
 
 ![STRIKE Preview](./strikelog.png)
