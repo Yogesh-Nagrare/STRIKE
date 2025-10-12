@@ -201,6 +201,10 @@ body {
   .typing-text{
     display: none;
   }
+  .login-btn{
+     width: 5em;
+     height: 3.5em;
+  }
   .navbar {
     position: fixed;
     top: 80px;
