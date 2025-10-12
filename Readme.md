@@ -1,4 +1,15 @@
-# 🚀 Modern Web Learning Platform
+## 🔗 Live Demo  
+[live demo](https://strikeyn.netlify.app/)
+
+
+![STRIKE Preview](./strikelog.png)
+
+# STRIKE — The Next-Gen Learning Platform
+
+STRIKE is a modern and visually immersive web platform built using HTML and CSS, designed to provide an engaging learning experience for tech enthusiasts.
+It offers a variety of in-demand courses such as DSA, System Design, GenAI, Blockchain, and Web Development — all presented with sleek animations, gradient effects, glowing interactions, and a fully responsive layout.
+
+The platform combines aesthetics with functionality, creating a dynamic environment where learners can explore and grow their technical skills.
 
 A visually stunning and responsive web project built using **HTML**, **CSS** featuring animations, gradient effects, hover interactions, and dynamic sections like **Courses**, **Instructor**, and **Footer** with glowing and animated elements.
 
@@ -71,5 +82,4 @@ Enhance animations with GSAP or Framer Motion
 👨‍💻 Author
 
 Yogesh Nagrare
-Frontend Developer | Passionate about clean design and interactivity
-📧 your.email@example.com
+MernStack Developer | Passionate about clean design and interactivity
